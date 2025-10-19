@@ -1,0 +1,140 @@
+[Sun Oct 19 03:06:23 AM UTC 2025] Starting backup...
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+tar: /etc/.pwd.lock: Cannot open: Permission denied
+tar: /etc/ufw/before.rules: Cannot open: Permission denied
+tar: /etc/ufw/before.init: Cannot open: Permission denied
+tar: /etc/ufw/user6.rules: Cannot open: Permission denied
+tar: /etc/ufw/after.init: Cannot open: Permission denied
+tar: /etc/ufw/user.rules: Cannot open: Permission denied
+tar: /etc/ufw/before6.rules: Cannot open: Permission denied
+tar: /etc/ufw/after.rules: Cannot open: Permission denied
+tar: /etc/ufw/after6.rules: Cannot open: Permission denied
+tar: /etc/ipsec.d/private: Cannot open: Permission denied
+tar: /etc/gshadow: Cannot open: Permission denied
+tar: /etc/sudoers.d/README: Cannot open: Permission denied
+tar: /etc/sudoers.d/ospd-openvas: Cannot open: Permission denied
+tar: /etc/sudoers.d/kali-grant-root: Cannot open: Permission denied
+tar: /etc/shadow: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_rsa_key: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_ecdsa_key: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_ed25519_key: Cannot open: Permission denied
+tar: /etc/ppp/chap-secrets: Cannot open: Permission denied
+tar: /etc/ppp/pap-secrets: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/ghost ninja.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/MSRD❤️.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Redmi 12.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO POP 7.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Verizon-SM-G950U-7e41.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Séjour.n001,.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/ghost ninja 1.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/BUREAU DU PREFET.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/LONGRICH 18H-21H.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/iPhone 8 Shemei pluto.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/itel S16 Pro.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Starlink.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO SPARK 8C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/MTN HomeBox_93232C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Flybox-59F1EB.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Wired connection 1.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Pixel_9376.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/shemei official😈👿.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Redmi 14C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO SPARK 10 Pro.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/4G-MIFI-C141.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/itel A70.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Ghost ninja👽.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/RESIDENCE PREFET.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/BEAC NKONGSAMBA.nmconnection: Cannot open: Permission denied
+tar: /etc/polkit-1/rules.d: Cannot open: Permission denied
+tar: /etc/redis: Cannot open: Permission denied
+tar: /etc/vpnc: Cannot open: Permission denied
+tar: /etc/credstore: Cannot open: Permission denied
+tar: /etc/sudoers: Cannot open: Permission denied
+tar: /etc/snmp/snmpd.conf: Cannot open: Permission denied
+tar: /etc/security/opasswd: Cannot open: Permission denied
+tar: /etc/mysql/debian.cnf: Cannot open: Permission denied
+tar: /etc/shadow-: Cannot open: Permission denied
+tar: /etc/openvas/gnupg: Cannot open: Permission denied
+tar: /etc/ssl/private: Cannot open: Permission denied
+tar: /etc/default/iodine: Cannot open: Permission denied
+tar: /etc/default/cacerts: Cannot open: Permission denied
+tar: /etc/ipsec.secrets: Cannot open: Permission denied
+tar: /etc/postgresql/17/main/pg_ident.conf: Cannot open: Permission denied
+tar: /etc/postgresql/17/main/pg_hba.conf: Cannot open: Permission denied
+tar: /etc/gophish/config.json: Cannot open: Permission denied
+tar: /etc/gshadow-: Cannot open: Permission denied
+tar: /etc/fwupd/fwupd.conf: Cannot open: Permission denied
+tar: /etc/credstore.encrypted: Cannot open: Permission denied
+tar: Exiting with failure status due to previous errors
+[Sun Oct 19 03:11:13 AM UTC 2025] ERROR: Failed to create backup
+[Sun Oct 19 03:16:06 AM UTC 2025] Starting backup...
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[Sun Oct 19 03:19:34 AM UTC 2025] Backup created: /home/ghost/backups/backup_2025-10-19_03-16-06.tar.gz
+[Sun Oct 19 03:19:34 AM UTC 2025] Cleanup done. Backup complete 
+[Sun Oct 19 05:40:24 AM UTC 2025] Starting backup...
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+tar: /etc/.pwd.lock: Cannot open: Permission denied
+tar: /etc/ufw/before.rules: Cannot open: Permission denied
+tar: /etc/ufw/before.init: Cannot open: Permission denied
+tar: /etc/ufw/user6.rules: Cannot open: Permission denied
+tar: /etc/ufw/after.init: Cannot open: Permission denied
+tar: /etc/ufw/user.rules: Cannot open: Permission denied
+tar: /etc/ufw/before6.rules: Cannot open: Permission denied
+tar: /etc/ufw/after.rules: Cannot open: Permission denied
+tar: /etc/ufw/after6.rules: Cannot open: Permission denied
+tar: /etc/ipsec.d/private: Cannot open: Permission denied
+tar: /etc/gshadow: Cannot open: Permission denied
+tar: /etc/sudoers.d/README: Cannot open: Permission denied
+tar: /etc/sudoers.d/ospd-openvas: Cannot open: Permission denied
+tar: /etc/sudoers.d/kali-grant-root: Cannot open: Permission denied
+tar: /etc/shadow: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_rsa_key: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_ecdsa_key: Cannot open: Permission denied
+tar: /etc/ssh/ssh_host_ed25519_key: Cannot open: Permission denied
+tar: /etc/ppp/chap-secrets: Cannot open: Permission denied
+tar: /etc/ppp/pap-secrets: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/ghost ninja.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/MSRD❤️.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Redmi 12.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO POP 7.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Verizon-SM-G950U-7e41.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Séjour.n001,.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/ghost ninja 1.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/BUREAU DU PREFET.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/LONGRICH 18H-21H.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/iPhone 8 Shemei pluto.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/itel S16 Pro.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Starlink.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO SPARK 8C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/MTN HomeBox_93232C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Flybox-59F1EB.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Wired connection 1.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Pixel_9376.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/shemei official😈👿.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Redmi 14C.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/TECNO SPARK 10 Pro.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/4G-MIFI-C141.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/itel A70.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/Ghost ninja👽.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/RESIDENCE PREFET.nmconnection: Cannot open: Permission denied
+tar: /etc/NetworkManager/system-connections/BEAC NKONGSAMBA.nmconnection: Cannot open: Permission denied
+tar: /etc/polkit-1/rules.d: Cannot open: Permission denied
+tar: /etc/redis: Cannot open: Permission denied
+tar: /etc/vpnc: Cannot open: Permission denied
+tar: /etc/credstore: Cannot open: Permission denied
+tar: /etc/sudoers: Cannot open: Permission denied
+tar: /etc/snmp/snmpd.conf: Cannot open: Permission denied
+tar: /etc/security/opasswd: Cannot open: Permission denied
+tar: /etc/mysql/debian.cnf: Cannot open: Permission denied
+tar: /etc/shadow-: Cannot open: Permission denied
+tar: /etc/openvas/gnupg: Cannot open: Permission denied
+tar: /etc/ssl/private: Cannot open: Permission denied
+tar: /etc/default/iodine: Cannot open: Permission denied
+[Sun Oct 19 05:40:54 AM UTC 2025] Starting backup...
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[Sun Oct 19 05:45:27 AM UTC 2025] Backup created: /home/ghost/backups/backup_2025-10-19_05-40-54.tar.gz
+[Sun Oct 19 05:45:27 AM UTC 2025] Cleanup done. Backup complete 
